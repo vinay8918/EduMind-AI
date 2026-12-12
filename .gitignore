@@ -1,0 +1,17 @@
+
+.env
+.env.*
+!.env.example
+
+**/__pycache__/
+*.pyc
+**/uploads/
+**/vector_db/
+
+**/node_modules/
+**/dist/
+venv/
+.venv/
+
+.vscode/
+.idea/
